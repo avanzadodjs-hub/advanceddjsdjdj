@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdvancedDJs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>AdvancedDJs</h1>
+    <p>"Donde la música y el estilo se encuentran"</p>
+    <div class="djs">
+      <div><strong>Cristian Páez – DJ</strong><br>Progressive House • Melodic House • Techno</div>
+      <div><strong>Víctor Fernández – DJ</strong><br>Indie Dance • Trance • House</div>
+    </div>
+  </header>
+
+  <section id="multimedia">
+    <h2>🎵 Sección Multimedia</h2>
+    <div class="custom-player">
+      <div class="eq-bars">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <audio id="player" src="assets/track1.mp3"></audio>
+      <div class="controls">
+        <button id="playPause">▶️</button>
+        <input type="range" id="progress" value="0" step="1">
+        <input type="range" id="volume" min="0" max="1" step="0.05" value="1">
+        <a href="https://youtube.com/@advanceddjs" target="_blank" class="yt-btn">🎥 YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contacto</h2>
+    <div class="contact-buttons">
+      <a href="https://wa.me/543584820903" class="btn-contact cristian" data-icon="📱">
+        Cristian Páez — WhatsApp
+      </a>
+      <a href="https://wa.me/543584871451" class="btn-contact victor" data-icon="📱">
+        Víctor Fernández — WhatsApp
+      </a>
+      <a href="mailto:avanzadodjs@gmail.com" class="btn-contact email" data-icon="📧">
+        Email
+      </a>
+      <a href="https://instagram.com/advanceddjs" target="_blank" class="btn-contact insta" data-icon="📸">
+        Instagram
+      </a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
